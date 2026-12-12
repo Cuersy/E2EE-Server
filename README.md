@@ -10,7 +10,7 @@
 
 E2E Encrypted Chat Server is a production-ready messaging platform that prioritizes security and privacy. Built with WebSocket for real-time communication and MongoDB for persistent storage, it delivers military-grade encryption without compromising on performance or user experience.
 
-### Key Highlights
+### Key Highlights YES
 
 -  **Zero-Knowledge Architecture** - Server cannot decrypt messages
 -  **Real-Time Communication** - Instant message delivery via WebSocket
